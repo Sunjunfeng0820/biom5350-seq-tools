@@ -1,5 +1,21 @@
 # biom5350-seq-tools
 
-Sequence utilities for BIOM5350.
-Edited on GitHub to test git pull.
-Work in progress - not ready to commit
+This repository contains a Python script for calculating sequence statistics from a FASTA file.
+
+## Usage
+
+```bash
+python gc_content.py example.fasta
+```
+
+## Output
+
+The script prints the length, GC content, and AT content of each sequence, followed by the mean GC content.
+
+## Author
+
+Junfeng Sun — BIOM5350
+
+```
+```
+
